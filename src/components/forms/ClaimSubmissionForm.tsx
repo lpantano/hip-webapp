@@ -572,7 +572,7 @@ export const ClaimSubmissionForm = ({ onSuccess, onCancel }: ClaimSubmissionForm
               })}
             </div>
 
-            <div className="flex gap-3 pt-4">
+            <div className="flex gap-3 pt-4 sticky bottom-0 z-10 bg-background border-t pb-4 -mx-4 px-4 sm:static sm:border-0 sm:mx-0 sm:px-0 sm:pb-0">
               <Button
                 type="submit"
                 disabled={isSubmitting}
