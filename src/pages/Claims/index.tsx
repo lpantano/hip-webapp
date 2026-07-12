@@ -497,7 +497,7 @@ const Claims = () => {
           {/* Paper Submission Dialog */}
           {user && showPaperForm && (
             <Dialog open={!!showPaperForm} onOpenChange={() => setShowPaperForm(null)}>
-              <DialogContent className="w-screen h-screen max-w-none max-h-none p-4 sm:p-6 m-0 rounded-none sm:w-auto sm:h-auto sm:max-w-[90vw] md:max-w-4xl sm:max-h-[90vh] sm:rounded-lg overflow-y-auto">
+              <DialogContent className="w-screen h-dvh max-w-none max-h-none p-4 sm:p-6 m-0 rounded-none sm:w-auto sm:h-auto sm:max-w-[90vw] md:max-w-4xl sm:max-h-[90vh] sm:rounded-lg overflow-y-auto">
                 {(() => {
                   const claim = filteredAndSortedClaims.find(c => c.id === showPaperForm);
                   return claim ? (
@@ -548,7 +548,7 @@ const Claims = () => {
                 }
               `}</style>
               <Dialog open={!!showReelClaim} onOpenChange={() => setShowReelClaim(null)}>
-                <DialogContent className="fixed inset-0 left-0 top-0 translate-x-0 translate-y-0 sm:left-[50%] sm:top-[50%] sm:translate-x-[-50%] sm:translate-y-[-50%] w-screen h-screen sm:w-auto sm:h-[95vh] sm:max-h-[800px] max-w-none max-h-none sm:max-w-[650px] p-0 m-0 rounded-none sm:rounded-lg overflow-hidden">
+                <DialogContent className="fixed inset-0 left-0 top-0 translate-x-0 translate-y-0 sm:left-[50%] sm:top-[50%] sm:translate-x-[-50%] sm:translate-y-[-50%] w-screen h-dvh sm:w-auto sm:h-[95vh] sm:max-h-[800px] max-w-none max-h-none sm:max-w-[650px] p-0 m-0 rounded-none sm:rounded-lg overflow-hidden">
                   {/* Custom close button with dark transparent background */}
                   <DialogClose className="absolute right-4 top-4 z-50 flex items-center justify-center w-10 h-10 rounded-full bg-black/60 backdrop-blur-sm hover:bg-black/70 transition-colors">
                     <X className="h-5 w-5 text-white" />
@@ -572,7 +572,7 @@ const Claims = () => {
           {/* Evidence Info Dialog */}
           {showEvidenceInfo && (
             <Dialog open={!!showEvidenceInfo} onOpenChange={() => setShowEvidenceInfo(null)}>
-              <DialogContent className="w-screen h-screen max-w-none max-h-none p-4 sm:p-6 m-0 rounded-none sm:w-auto sm:h-auto sm:max-w-[600px] sm:max-h-[90vh] sm:rounded-lg overflow-y-auto">
+              <DialogContent className="w-screen h-dvh max-w-none max-h-none p-4 sm:p-6 m-0 rounded-none sm:w-auto sm:h-auto sm:max-w-[600px] sm:max-h-[90vh] sm:rounded-lg overflow-y-auto">
                 <DialogTitle>Understanding Evidence</DialogTitle>
                 <div className="space-y-4 text-sm">
                   <div>
@@ -635,7 +635,7 @@ const Claims = () => {
                   <Plus className="w-6 h-6 group-hover:scale-110 transition-transform" />
                 </button>
               </DialogTrigger>
-              <DialogContent className="w-screen h-screen max-w-none max-h-none p-4 sm:p-6 m-0 rounded-none sm:w-auto sm:h-auto sm:max-w-[90vw] md:max-w-4xl sm:max-h-[90vh] sm:rounded-lg overflow-y-auto">
+              <DialogContent className="w-screen h-dvh max-w-none max-h-none p-4 sm:p-6 m-0 rounded-none sm:w-auto sm:h-auto sm:max-w-[90vw] md:max-w-4xl sm:max-h-[90vh] sm:rounded-lg overflow-y-auto">
                 <DialogTitle>Submit a new claim</DialogTitle>
                 <ClaimSubmissionForm
                   onSuccess={() => {

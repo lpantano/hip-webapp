@@ -70,7 +70,7 @@ export const SourceFormDialog: React.FC<SourceFormDialogProps> = ({
 
   return (
     <Dialog open={isOpen} onOpenChange={(open) => !open && handleClose()}>
-      <DialogContent className="max-w-[95vw] sm:max-w-xl max-h-[80vh] overflow-y-auto">
+      <DialogContent className="max-w-[95vw] sm:max-w-xl max-h-[80dvh] overflow-y-auto">
         <DialogTitle>Add Source to claim</DialogTitle>
         <div className="space-y-3">
           <div>
@@ -97,7 +97,7 @@ export const SourceFormDialog: React.FC<SourceFormDialogProps> = ({
               placeholder="Short description"
             />
           </div>
-          <div className="flex gap-2 justify-end">
+          <div className="flex gap-2 justify-end sticky bottom-0 z-10 bg-background border-t pb-4 -mx-6 px-6 pt-3 sm:static sm:border-0 sm:mx-0 sm:px-0 sm:pb-0 sm:pt-0">
             <Button variant="outline" size="sm" onClick={handleClose}>
               Cancel
             </Button>
