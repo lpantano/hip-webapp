@@ -4,6 +4,12 @@ This directory contains Supabase Edge Functions for the Evidence Decoded platfor
 
 ## Functions
 
+> **send-slack-notification** (and its `notify_slack_*` DB triggers) now live in
+> [hip-db](https://github.com/Health-Integrity-Project/hip-db) under
+> `supabase/functions/send-slack-notification`, deployed with `npm run functions:deploy`
+> there. The trigger targets come from Supabase Vault and the function requires
+> `x-trigger-secret`. Do not deploy a copy from this repo.
+
 ### send-application-emails
 
 Automatically sends confirmation emails to applicants and notification emails to administrators when community applications (expert/researcher) are submitted.
